@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CLP.AI | Cinematic AI Video Editorial</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-highest": "#2d3449",
+              "on-surface-variant": "#cfc2d6",
+              "on-tertiary-fixed-variant": "#5a00c6",
+              "on-secondary-fixed": "#001f25",
+              "secondary-container": "#00cbe6",
+              "on-tertiary-container": "#36007d",
+              "primary-fixed-dim": "#ddb7ff",
+              "on-secondary-container": "#00515d",
+              "surface-tint": "#ddb7ff",
+              "on-primary-fixed-variant": "#6900b3",
+              "on-primary-fixed": "#2c0051",
+              "tertiary-fixed": "#eaddff",
+              "on-tertiary": "#3f008e",
+              "inverse-on-surface": "#283044",
+              "primary-container": "#b76dff",
+              "secondary-fixed-dim": "#2fd9f4",
+              "surface-container-high": "#222a3d",
+              "surface-container": "#171f33",
+              "outline-variant": "#4d4354",
+              "primary-fixed": "#f0dbff",
+              "surface-dim": "#0b1326",
+              "on-surface": "#dae2fd",
+              "on-secondary-fixed-variant": "#004e5a",
+              "on-secondary": "#00363e",
+              "inverse-surface": "#dae2fd",
+              "on-primary": "#490080",
+              "error": "#ffb4ab",
+              "on-background": "#dae2fd",
+              "tertiary-fixed-dim": "#d2bbff",
+              "on-primary-container": "#400071",
+              "primary": "#ddb7ff",
+              "surface-container-low": "#131b2e",
+              "background": "#0b1326",
+              "tertiary-container": "#a476ff",
+              "tertiary": "#d2bbff",
+              "error-container": "#93000a",
+              "secondary": "#5de6ff",
+              "on-error": "#690005",
+              "surface-bright": "#31394d",
+              "on-error-container": "#ffdad6",
+              "secondary-fixed": "#a2eeff",
+              "on-tertiary-fixed": "#25005a",
+              "surface": "#0b1326",
+              "surface-variant": "#2d3449",
+              "inverse-primary": "#842bd2",
+              "surface-container-lowest": "#060e20",
+              "outline": "#988d9f"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-card {
+        background: rgba(23, 31, 51, 0.7);
+        backdrop-filter: blur(20px);
+      }
+      ::-webkit-scrollbar { width: 6px; }
+      ::-webkit-scrollbar-track { background: #060e20; }
+      ::-webkit-scrollbar-thumb { background: #2d3449; border-radius: 10px; }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary/30">
+<!-- TopNavBar -->
+<nav class="bg-[#171f33]/70 backdrop-blur-xl text-[#ddb7ff] font-['Manrope'] text-sm tracking-wide uppercase docked full-width top-0 sticky z-50 flex justify-between items-center w-full px-8 h-16 shadow-[0_40px_40px_-15px_rgba(221,183,255,0.12)]">
+<div class="flex items-center gap-8">
+<span class="text-2xl font-black tracking-tighter text-white bg-clip-text bg-gradient-to-r from-[#ddb7ff] to-[#b76dff]">CLP.AI</span>
+<div class="hidden md:flex gap-6">
+<a class="text-[#ddb7ff] font-bold border-b-2 border-[#ddb7ff] pb-1" href="#">Projects</a>
+<a class="text-slate-400 hover:text-white transition-colors" href="#">Library</a>
+<a class="text-slate-400 hover:text-white transition-colors" href="#">Assets</a>
+<a class="text-slate-400 hover:text-white transition-colors" href="#">Team</a>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 text-slate-400 hover:text-white hover:bg-white/5 transition-all duration-300 rounded-full scale-95 active:scale-90">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="p-2 text-slate-400 hover:text-white hover:bg-white/5 transition-all duration-300 rounded-full scale-95 active:scale-90">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+</button>
+<div class="h-8 w-8 rounded-full bg-surface-container-highest overflow-hidden border border-outline-variant/30">
+<img alt="User Profile" data-alt="Professional headshot of a creative director in a minimalist studio setting with soft cinematic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMxcOY5N-cikpQc10Ya3MCu19XnUXWtU8nwU3l6sL3GSnV3axh4iVFfAZjeKGbW22qi2UMEZK6n2zp0zLnFPvFBNOpcgAxswHTN9y-I3Sha4ZlIWBl1ti1IkFguSaF6rS-Sd3G8qUz1hd_MiG8eB72s3P1WOn3Kltbsa8I6U38SAE1rDB2hlZzMooGfOc_JTWYVIWq6gIWkvZcYO-xgT0JoJkM1M1tA8VWklsWyOMtRfooI-6sUfi2ZsP22Zul5CoiDzJ_ukEL_E8"/>
+</div>
+</div>
+</nav>
+<div class="flex min-h-[calc(100vh-4rem)]">
+<!-- SideNavBar / Configuration Sidebar -->
+<aside class="bg-[#0b1326] fixed left-0 top-0 h-screen w-80 z-40 flex flex-col py-8 px-6 gap-6 pt-20 border-r border-outline-variant/10 overflow-y-auto">
+<div class="mb-2">
+<h3 class="font-headline text-[0.75rem] font-medium tracking-[0.05em] uppercase text-slate-500 mb-4">Input Stage</h3>
+<div class="group cursor-pointer relative rounded-xl border-2 border-dashed border-secondary/30 bg-surface-container-low hover:bg-secondary/5 hover:border-secondary transition-all p-8 flex flex-col items-center justify-center text-center gap-3">
+<span class="material-symbols-outlined text-secondary text-4xl" data-icon="cloud_upload">cloud_upload</span>
+<div>
+<p class="text-sm font-semibold text-on-surface">Upload Source Video</p>
+<p class="text-xs text-slate-500 mt-1">MP4, MOV up to 2GB</p>
+</div>
+</div>
+</div>
+<div class="space-y-6">
+<h3 class="font-headline text-[0.75rem] font-medium tracking-[0.05em] uppercase text-slate-500">Editor Suite Configuration</h3>
+<!-- Whisper AI Model -->
+<div class="space-y-2">
+<label class="text-xs font-medium text-slate-400 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="record_voice_over">record_voice_over</span>
+                        Whisper AI Model
+                    </label>
+<select class="w-full bg-surface-container-lowest border-outline-variant/20 rounded-lg text-sm text-on-surface focus:ring-secondary focus:border-secondary">
+<option>Tiny (Fastest)</option>
+<option selected="">Small (Balanced)</option>
+<option>Medium (High Accuracy)</option>
+</select>
+</div>
+<!-- Toggles -->
+<div class="space-y-4">
+<div class="flex items-center justify-between p-3 rounded-xl bg-surface-container hover:bg-surface-container-high transition-colors group">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="aspect_ratio">aspect_ratio</span>
+<span class="text-sm font-medium">Auto-Reframing</span>
+</div>
+<button class="w-10 h-5 rounded-full bg-primary/20 relative flex items-center px-1 transition-colors">
+<div class="w-3.5 h-3.5 rounded-full bg-primary translate-x-4"></div>
+</button>
+</div>
+<div class="flex items-center justify-between p-3 rounded-xl bg-surface-container hover:bg-surface-container-high transition-colors group">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary" data-icon="closed_caption">closed_caption</span>
+<span class="text-sm font-medium">Hard Subtitles</span>
+</div>
+<button class="w-10 h-5 rounded-full bg-slate-700 relative flex items-center px-1 transition-colors">
+<div class="w-3.5 h-3.5 rounded-full bg-slate-400"></div>
+</button>
+</div>
+</div>
+<button class="w-full py-3 px-4 bg-gradient-to-r from-primary to-primary-container text-on-primary-fixed font-bold rounded-xl flex items-center justify-center gap-2 shadow-[0_0_20px_rgba(221,183,255,0.2)] hover:scale-[1.02] active:scale-95 transition-all">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+                    New Project
+                </button>
+</div>
+<div class="mt-auto pt-6 border-t border-outline-variant/10 flex flex-col gap-2">
+<a class="flex items-center gap-3 px-3 py-2 text-slate-500 hover:text-slate-200 transition-colors text-sm font-medium uppercase tracking-wider" href="#">
+<span class="material-symbols-outlined" data-icon="description">description</span> Docs
+                </a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-500 hover:text-slate-200 transition-colors text-sm font-medium uppercase tracking-wider" href="#">
+<span class="material-symbols-outlined" data-icon="help_outline">help_outline</span> Support
+                </a>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="ml-80 flex-1 p-12 pb-32 space-y-24">
+<!-- Section 1: Initial Processing -->
+<section class="flex flex-col items-center justify-center py-20">
+<div class="relative group">
+<div class="absolute -inset-1 bg-gradient-to-r from-primary to-secondary rounded-full blur opacity-40 group-hover:opacity-75 transition duration-1000 group-hover:duration-200 animate-pulse"></div>
+<button class="relative px-12 py-6 bg-surface-container-lowest rounded-full text-xl font-headline font-extrabold text-white flex items-center gap-4 border border-white/10 hover:border-white/30 transition-all">
+                        🚀 Start Processing Video
+                    </button>
+</div>
+<div class="mt-12 w-full max-w-2xl space-y-4">
+<div class="flex items-center justify-between text-sm font-medium text-slate-400 px-2">
+<span class="flex items-center gap-2">
+<span class="animate-spin material-symbols-outlined text-secondary" data-icon="sync">sync</span>
+                            Transcribing audio &amp; analyzing semantic highlights...
+                        </span>
+<span>45%</span>
+</div>
+<div class="h-2 w-full bg-surface-container-lowest rounded-full overflow-hidden">
+<div class="h-full w-[45%] bg-gradient-to-r from-secondary to-secondary-container rounded-full"></div>
+</div>
+<div class="grid grid-cols-3 gap-4 mt-8 opacity-40">
+<div class="h-24 rounded-xl bg-surface-container-low animate-pulse"></div>
+<div class="h-24 rounded-xl bg-surface-container-low animate-pulse"></div>
+<div class="h-24 rounded-xl bg-surface-container-low animate-pulse"></div>
+</div>
+</div>
+</section>
+<!-- Section 2: Interactive Review -->
+<section class="space-y-8">
+<div class="flex items-end justify-between">
+<div>
+<h2 class="text-3xl font-headline font-bold text-white tracking-tight">AI Highlight Proposals</h2>
+<p class="text-slate-400 mt-2">Semantic analysis has identified 4 viral moments.</p>
+</div>
+<div class="flex gap-2">
+<span class="px-3 py-1 bg-surface-container-high rounded-full text-xs font-bold text-primary uppercase tracking-widest border border-primary/20">AI Sorted</span>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+<!-- Proposal Card 1 -->
+<div class="glass-card rounded-lg p-6 border border-outline-variant/10 flex flex-col gap-4 hover:border-primary/40 transition-all group">
+<div class="flex justify-between items-start">
+<h3 class="text-lg font-bold text-primary">The Hook: Industry Insight</h3>
+<span class="bg-surface-container-highest px-3 py-1 rounded-md text-xs font-mono text-secondary-fixed">12.5s - 45.0s</span>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed">
+                            This segment contains a high-energy statement about the future of AI that aligns perfectly with trending "Thought Leader" aesthetics. High sentiment score (0.92).
+                        </p>
+<details class="group/accordion">
+<summary class="list-none flex items-center gap-2 text-xs font-bold text-slate-500 cursor-pointer hover:text-on-surface uppercase tracking-widest">
+<span class="material-symbols-outlined text-sm group-open/accordion:rotate-90 transition-transform" data-icon="chevron_right">chevron_right</span>
+                                View Full Transcript
+                            </summary>
+<div class="mt-4 p-4 rounded-xl bg-surface-container-lowest text-sm text-slate-400 italic border-l-2 border-primary/40">
+                                "...and that's exactly why we believe the cinematic void isn't just a design choice, it's a fundamental shift in how we perceive digital interfaces in the age of generative intelligence..."
+                            </div>
+</details>
+<div class="mt-2 pt-4 border-t border-outline-variant/5 flex justify-between items-center">
+<label class="flex items-center gap-3 cursor-pointer group/check">
+<div class="w-6 h-6 rounded-md border-2 border-outline-variant flex items-center justify-center group-hover/check:border-secondary transition-colors group-has-[:checked]:bg-secondary group-has-[:checked]:border-secondary">
+<input checked="" class="hidden" type="checkbox"/>
+<span class="material-symbols-outlined text-on-secondary-fixed text-sm font-black" data-icon="check">check</span>
+</div>
+<span class="text-sm font-semibold text-slate-300">Approve to Render</span>
+</label>
+<button class="text-slate-500 hover:text-error transition-colors">
+<span class="material-symbols-outlined" data-icon="delete">delete</span>
+</button>
+</div>
+</div>
+<!-- Proposal Card 2 -->
+<div class="glass-card rounded-lg p-6 border border-outline-variant/10 flex flex-col gap-4 hover:border-primary/40 transition-all group">
+<div class="flex justify-between items-start">
+<h3 class="text-lg font-bold text-primary">Key Feature Reveal</h3>
+<span class="bg-surface-container-highest px-3 py-1 rounded-md text-xs font-mono text-secondary-fixed">1:02s - 1:28s</span>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed">
+                            The visual transition here is sharp and demonstrative. AI suggests a "Product Review" style crop for maximum engagement on TikTok.
+                        </p>
+<details class="group/accordion">
+<summary class="list-none flex items-center gap-2 text-xs font-bold text-slate-500 cursor-pointer hover:text-on-surface uppercase tracking-widest">
+<span class="material-symbols-outlined text-sm group-open/accordion:rotate-90 transition-transform" data-icon="chevron_right">chevron_right</span>
+                                View Full Transcript
+                            </summary>
+<div class="mt-4 p-4 rounded-xl bg-surface-container-lowest text-sm text-slate-400 italic border-l-2 border-primary/40">
+                                "...simply drag and drop your footage into the cloud portal and watch as the neural engine begins to segment your narrative into micro-bits..."
+                            </div>
+</details>
+<div class="mt-2 pt-4 border-t border-outline-variant/5 flex justify-between items-center">
+<label class="flex items-center gap-3 cursor-pointer group/check">
+<div class="w-6 h-6 rounded-md border-2 border-outline-variant flex items-center justify-center group-hover/check:border-secondary transition-colors group-has-[:checked]:bg-secondary group-has-[:checked]:border-secondary">
+<input class="hidden" type="checkbox"/>
+<span class="material-symbols-outlined text-on-secondary-fixed text-sm font-black opacity-0 group-has-[:checked]:opacity-100" data-icon="check">check</span>
+</div>
+<span class="text-sm font-semibold text-slate-300">Approve to Render</span>
+</label>
+<button class="text-slate-500 hover:text-error transition-colors">
+<span class="material-symbols-outlined" data-icon="delete">delete</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Final Results Gallery -->
+<section class="space-y-8">
+<div class="flex items-center justify-between">
+<div>
+<h2 class="text-3xl font-headline font-bold text-white tracking-tight">Exported Shorts</h2>
+<p class="text-slate-400 mt-2">Ready for social distribution.</p>
+</div>
+<button class="bg-primary text-on-primary-fixed px-6 py-3 rounded-xl font-bold flex items-center gap-2 hover:shadow-[0_0_20px_rgba(221,183,255,0.4)] transition-all">
+<span class="material-symbols-outlined" data-icon="download_for_offline">download_for_offline</span>
+                        Download All
+                    </button>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+<!-- Video Result Card -->
+<div class="group relative aspect-[9/16] rounded-lg overflow-hidden bg-surface-container shadow-2xl">
+<img alt="Video frame preview" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Vertical 9:16 video frame preview of a speaker on a stage with vibrant purple stage lighting and a blurred audience" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDd8BFDnMygYDn0kpSJ0-m-FZB2Fwg6yxc3yVRydIovtfqYP98SAQInC9LWJQ2A_EJmeC_ZJqkmRYNdLfsHG3MmdjvVCzw_EMy0nK_ndFk4zUy0yGU_iXBLMY4MTnGWafEIICzR_NwrV6Y316Ix2N1mF2EOc_p18kJjteg_wLA5Y2GRwG1of3A2X7AGjrQv3GgqazUkNPcY13B-LnFl2VAmnsZr0sPBW3RZ13g5Nzk4pBwFtE2Fmkl96vSkFffCRfbbZ8KDWprGJgU"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-60"></div>
+<div class="absolute bottom-0 inset-x-0 p-6 flex flex-col gap-4 translate-y-4 group-hover:translate-y-0 transition-transform">
+<div class="flex flex-col">
+<span class="text-xs font-bold text-secondary uppercase tracking-widest">Short #01</span>
+<h4 class="text-lg font-bold text-white truncate">The Hook: Industry Insight</h4>
+</div>
+<div class="flex gap-2">
+<button class="flex-1 bg-white/10 backdrop-blur-md hover:bg-white/20 py-2 rounded-lg text-sm font-bold flex items-center justify-center gap-2 transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="play_arrow">play_arrow</span> Preview
+                                </button>
+<button class="p-2 bg-secondary text-on-secondary-fixed rounded-lg hover:bg-secondary-container transition-colors">
+<span class="material-symbols-outlined" data-icon="download">download</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Video Result Card 2 -->
+<div class="group relative aspect-[9/16] rounded-lg overflow-hidden bg-surface-container shadow-2xl">
+<img alt="Video frame preview" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Vertical 9:16 cinematic close-up of high-end computer hardware with glowing blue LED fans and internal electronics" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKCOnmjLtNUELXWN28wZSlCHdU3PuTiH-2Wg3DQY23vsT6FpR26lbKB0_2k_BHl81kNeGjKjfCIabw5dDUKryCue_3BU_lmJuNyXdFeYs8eln_0cyzkoHIHla0gduH2aWaFQbaQw9jKTgDOlKxT1IPYjfpW5IRDCgMsNp3IwrqD31uZNQEP-eWkC5BLnFUQPpOJwALeIxJO7GbcoJBraZ3z8CA_whE79_ZmjqotUYws-GbkAyTuWpf3ZT0-ar4PLVHM4nZu_xNDq8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-60"></div>
+<div class="absolute bottom-0 inset-x-0 p-6 flex flex-col gap-4 translate-y-4 group-hover:translate-y-0 transition-transform">
+<div class="flex flex-col">
+<span class="text-xs font-bold text-secondary uppercase tracking-widest">Short #02</span>
+<h4 class="text-lg font-bold text-white truncate">Key Feature Reveal</h4>
+</div>
+<div class="flex gap-2">
+<button class="flex-1 bg-white/10 backdrop-blur-md hover:bg-white/20 py-2 rounded-lg text-sm font-bold flex items-center justify-center gap-2 transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="play_arrow">play_arrow</span> Preview
+                                </button>
+<button class="p-2 bg-secondary text-on-secondary-fixed rounded-lg hover:bg-secondary-container transition-colors">
+<span class="material-symbols-outlined" data-icon="download">download</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+</div>
+<!-- Sticky Action Footer -->
+<div class="fixed bottom-0 right-0 w-[calc(100%-20rem)] z-50 p-6">
+<div class="bg-surface-container-high/80 backdrop-blur-2xl rounded-xl border border-outline-variant/20 p-4 shadow-[0_-20px_50px_rgba(0,0,0,0.5)] flex justify-between items-center">
+<div class="flex items-center gap-4 px-4">
+<span class="text-sm font-medium text-slate-300">2 Proposals Selected</span>
+<span class="text-xs text-slate-500">• Est. Render Time: 4m 30s</span>
+</div>
+<div class="flex gap-4">
+<button class="px-6 py-2 border border-error/50 text-error hover:bg-error/10 rounded-xl text-sm font-bold flex items-center gap-2 transition-all">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+                    Trash Unselected &amp; Ask AI to rethink
+                </button>
+<button class="px-8 py-2 bg-gradient-to-r from-emerald-500 to-teal-600 text-white rounded-xl text-sm font-bold flex items-center gap-2 shadow-lg shadow-emerald-900/20 hover:scale-[1.02] transition-all">
+<span class="material-symbols-outlined" data-icon="movie_edit">movie_edit</span>
+                    Approve Selected &amp; Start Render
+                </button>
+</div>
+</div>
+</div>
+<!-- Footer Component -->
+<footer class="bg-[#060e20]/80 backdrop-blur-md fixed bottom-0 right-0 w-[calc(100%-20rem)] z-30 flex justify-between items-center px-12 py-4 h-12">
+<p class="font-['Inter'] text-xs text-slate-500">© 2024 Cinematic Void AI Editorial.</p>
+<div class="flex gap-6">
+<a class="font-['Inter'] text-xs text-slate-500 hover:text-[#5de6ff] transition-colors" href="#">Terms</a>
+<a class="font-['Inter'] text-xs text-slate-500 hover:text-[#5de6ff] transition-colors" href="#">Privacy</a>
+<a class="font-['Inter'] text-xs text-slate-500 hover:text-[#5de6ff] transition-colors" href="#">API Documentation</a>
+</div>
+</footer>
+</body></html>
